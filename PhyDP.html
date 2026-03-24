@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Computer Science Department | Metro College</title>
+    <link rel="stylesheet" href="dept-style.css">
+<style>body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    color: #2c3e501;
+    background-color: #fcfcfc;
+}
+
+/* Nav Styles */
+.dept-nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 5%;
+    background: #002347;
+    color: white;
+    align-items: center;
+}
+
+.back-link { color: #8bb9e8; text-decoration: none; font-size: 0.9rem; }
+
+/* Header/Hero */
+.dept-header {
+    background: #007fad ;
+    color: white;
+    padding: 80px 10%;
+    text-align: left;
+    border-bottom: 5px solid #00a8ff;
+}
+
+.dept-header h1 { font-size: 3rem; margin: 0; }
+.dept-header p { font-size: 1.2rem; max-width: 600px; opacity: 0.8; }
+
+/* Content Layout */
+.content-wrapper { padding: 50px 10%; }
+
+.info-section h2, .faculty-preview h2 {
+    border-left: 5px solid #00a8ff;
+    padding-left: 15px;
+    margin-bottom: 30px;
+}
+
+.program-list {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    margin-bottom: 50px;
+}
+
+.program-item {
+    background: white;
+    padding: 25px;
+    border: 1px solid #eee;
+    box-shadow: 4px 4px 0px #00a8ff;
+}
+
+.view-btn {
+    background: #00a8ff;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    cursor: pointer;
+    font-weight: bold;
+    border-radius: 4px;
+}
+/* Rolling Gallery */
+.scroll-container { overflow: hidden; background: white; padding: 20px 0; }
+.scroll-content { display: flex; width: calc(300px * 6); animation: scroll 15s linear infinite; }
+.scroll-content img { width: 300px; height: 200px; margin: 0 10px; border-radius: 8px; }
+
+@keyframes scroll {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(calc(-300px * 3)); }
+}
+
+
+footer {
+    text-align: center;
+    padding: 30px;
+    font-size: 0.8rem;
+    color: #777;
+    border-top: 1px solid #eee;
+}</style>
+</head>
+<body>
+
+    <nav class="dept-nav">
+        <a href="file:///C:/Users/admin/Desktop/clg.web/Clg%20hm.html#home" class="back-link">&larr; Back to College Home</a>
+        <div class="dept-title">Department of Physics</div>
+    </nav>
+
+    <header class="dept-header">
+        <h1>DEPARTMENT OF PHYSICS</h1>
+        <p>"Unveiling the Secrets of the Universe," "Where Laws of Nature Come Alive," "Physics: The Language of the Cosmos," and "From Atoms to Galaxies: Understand It All". </p>
+    </header>
+
+    <main class="content-wrapper">
+        
+        <section class="info-section">
+            <h2>Our Programs</h2>
+            <div class="program-list">
+                <div class="program-item">
+                    <h3>B.Sc. in Computer Science</h3>
+                    <p>A 4-year foundation in algorithms, data structures, and systems.</p>
+                </div>
+                <div class="program-item">
+                    <h3>M.Sc. in Data Science</h3>
+                    <p>Advanced statistical modeling and machine learning applications.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="faculty-preview">
+            <h2>Leading Faculty</h2>
+            <p>Our professors are industry veterans from Silicon Valley and top-tier research labs.</p>
+            <button class="view-btn">View All Faculty</button>
+        </section>
+
+        <section id="photos">
+        <h2>Photo Gallery</h2>
+        <div class="scroll-container">
+            <div class="scroll-content">
+                <img src="C:\Users\admin\Desktop\clg.web\icons\lab-innovation.png" alt="Work 1">
+                <img src="C:\Users\admin\Desktop\clg.web\icons\lab-innovation.png" alt="Work 2">
+                <img src="https://via.placeholder.com/300x200" alt="Work 3">
+                <img src="https://via.placeholder.com/300x200" alt="Work 4">
+                <img src="https://via.placeholder.com/300x200" alt="Work 1">
+                <img src="https://via.placeholder.com/300x200" alt="Work 2">
+            </div>
+        </div>
+    </section>
+
+    </main>
+
+    <footer>
+        <p>Contact: 9591454293 | Building : NEAR NEW TAHASIL B.B ROAD SHAHAPUR, Room 402</p>
+    </footer>
+
+</body>
+</html>
